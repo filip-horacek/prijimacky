@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f1e7">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Přijímačky na 10 minut</title>
+  <meta name="claude:search" content="Mobilní aplikace na denní procvičování přijímaček z matematiky a češtiny. Každý den 10 lehkých úloh s výběrem odpovědi a vysvětlením, série dnů v řadě a statistiky podle týdnů a témat. Světlý teplý vzhled s velkými tlačítky. Podobné jako Duolingo, jen na přijímačky.">  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233b4cca'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3E10%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app" aria-live="polite"><p class="loading">Načítám…</p></main>
+  <nav id="nav" hidden>
+    <button data-act="nav" data-to="home">Dnes</button>
+    <button data-act="nav" data-to="stats">Statistiky</button>
+    <button data-act="nav" data-to="profile">Profil</button>
+  </nav>
+  <div id="toast" role="status"></div>
+  <script src="config.js"></script>
+  <script src="js/tasks-math.js"></script>
+  <script src="js/tasks-cs.js"></script>
+  <script src="js/daily.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
